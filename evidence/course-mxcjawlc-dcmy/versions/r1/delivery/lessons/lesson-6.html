@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1a202c; background: #f7fafc; margin: 0; padding: 1.5rem; font-size: 1rem; }
+main { max-width: 48rem; margin: 0 auto; }
+h1 { font-size: 1.75rem; margin-top: 1.5rem; color: #1a202c; }
+h2 { font-size: 1.5rem; margin-top: 1.25rem; color: #1a202c; }
+h3 { font-size: 1.25rem; margin-top: 1rem; color: #1a202c; }
+p { margin: 0.75rem 0; }
+code { background: #edf2f7; padding: 0.125rem 0.25rem; border-radius: 0.25rem; font-family: ui-monospace, "SF Mono", "Courier New", monospace; }
+pre { background: #1a202c; color: #f7fafc; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; }
+pre code { background: transparent; padding: 0; color: inherit; }
+ul, ol { margin: 0.75rem 0; padding-left: 1.5rem; }
+li { margin: 0.25rem 0; }
+a { color: var(--aicf-accent); text-decoration: underline; }
+    /* F4B T3 — shared WCAG AA base (learner package + slides) */
+    :root {
+      --aicf-bg: #ffffff;
+      --aicf-bg-alt: #f7fafc;
+      --aicf-fg: #1a202c;
+      --aicf-muted: #4a5568;
+      --aicf-border: #e2e8f0;
+      --aicf-accent: #2c7a7b;
+      --aicf-accent-fg: #ffffff;
+      --aicf-code-bg: #edf2f7;
+      --aicf-pre-bg: #1a202c;
+      --aicf-pre-fg: #f7fafc;
+      --aicf-focus-ring: #2c7a7b;
+    }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible,
+    input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--aicf-focus-ring);
+      outline-offset: 2px;
+    }
+    img { max-width: 100%; height: auto; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+</style>
+</head>
+<body>
+<main role="main">
+<article aria-label="Lesson 6 content">
+<h2>Bienvenida</h2>
+<p>Bienvenido a Lección 2: Aplicación práctica del riesgo — Identificación, Medición. En esta lección, junto al docente, recorres con datos y ejemplos del sistema financiero peruano los conceptos para operar el sistema de gestión de riesgos de una fintech bajo supervisión de la SBS. Cada sección termina en algo verificable: un registro, una calificación, una decisión.</p>
+<h2>Contacto y Soporte</h2>
+<p>Canal de contacto y soporte académico: soporte@academiainnovaing.pe (respuesta en menos de 24 horas hábiles). El canal de ayuda abarca asistencia técnica de la plataforma y consultas de contenido.</p>
+<h2>Preguntas Frecuentes</h2>
+<ul>
+<li><strong>¿Esta consulta aplica a mi fintech si aún está en sandbox?</strong> Sí: el diseño es proporcional; usa el mismo esqueleto con menos eventos.</li>
+<li><strong>¿Necesito datos históricos?</strong> Para calibrar anclas y KRIs, sí; con menos de dos años usa la matriz con anclas del sector.</li>
+<li><strong>¿Qué pasa si mi duda es regulatoria y no técnica?</strong> Escálala al canal de soporte con la etiqueta normativa y llega al instructor responsable del módulo.</li>
+</ul>
+<h2>Accesibilidad</h2>
+<p>Accesibilidad de la lección: los diagramas incluyen texto alternativo descriptivo, los bloques de código llegan con fuente monoespaciada ampliable y cada ejercicio resulta compatible con lector de pantalla. Para un ajuste adicional, escríbenos por el canal de soporte.</p>
+<h2>Learning Objectives</h2>
+<ul>
+<li>Describir el contenido mínimo del apetito de riesgo que el directorio debe aprobar y revisar al menos una vez al año.</li>
+<li>Diseñar indicadores clave de riesgo (KRIs) para el riesgo de fraude externo en pagos QR interoperables Yape-Plin.</li>
+<li>Validar que un apetito de riesgo propuesto sea coherente con la estrategia y el tamaño de una fintech en supervisión.</li>
+</ul>
+<h2>Introduction</h2>
+<p>El apetito de riesgo debe ser aprobado por el directorio y revisado al menos una vez al año . El documento de apetito traduce la estrategia en límites medibles: exposición máxima por categoría (por ejemplo, pérdida operacional anual esperada &lt; PEN 400.000), tolerancias por evento severo (P95 &lt; PEN 250.000) y umbrales de escalamiento (2 breach de tolerancia consecutivos → revisión extraordinaria). El apetito sin límites numéricos es una declaración de intenciones, no un instrumento de gobierno.. Esta lección trabaja esos conceptos a nivel evaluate: no basta reconocerlos, hay que aplicarlos sobre artefactos concretos.</p>
+<h2>Key Concepts</h2>
+<h3>1. El apetito de riesgo del directorio</h3>
+<p>La matriz de riesgos debe documentar la probabilidad e impacto de cada evento y el apetito de riesgo debe ser aprobado por el directorio cada año. El apetito de riesgo debe ser aprobado por el directorio y revisado al menos una vez al año . El documento de apetito traduce la estrategia en límites medibles: exposición máxima por categoría (por ejemplo, pérdida operacional anual esperada &lt; PEN 400.000), tolerancias por evento severo (P95 &lt; PEN 250.000) y umbrales de escalamiento (2 breach de tolerancia consecutivos → revisión extraordinaria). El apetito sin límites numéricos es una declaración de intenciones, no un instrumento de gobierno.</p>
+<p>El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos y la matriz de riesgos debe documentar la probabilidad e impacto de cada evento. La decisión de diseño es la granularidad del apetito: un límite global único es simple pero no acciona ninguna acción específica; límites por categoría (fraude, tecnológico, legal) con umbrales de alerta al 70% y 90% permiten gestión anticipada. La práctica converge en 5-8 límites cuantitativos con semáforo.</p>
+<p>Ejemplo concreto: Las entidades reportan eventos de pérdida operacional con taxonomías estándar y la medición admite matrices de calor y escenarios de pérdida. El apetito de una fintech de pagos fija «pérdida anual por fraude externo &lt; PEN 300.000»; el KRI mensual cruza el 72% en octubre y dispara la alerta temprana al comité.</p>
+<h3>2. KRIs: de la matriz al tablero mensual</h3>
+<p>Cada proceso exige artefactos auditables: inventario, matriz, KRIs, planes y reportes y la granularidad recomendada son 30 a 60 eventos por categoría SBS. La SBS recomienda que la alta dirección revise los indicadores clave de riesgo (KRIs) con frecuencia mensual . Un KRI operativo tiene cuatro atributos: fórmula medible contra un sistema de datos real, meta (umbral verde), umbral de alerta (ámbar, típicamente 70-90% de la meta) y responsable de respuesta. La cadena completa es: evento de la matriz → KRI → límite del apetito → acción cuando se rompe.</p>
+<p>Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad y el reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. El anti-patrón es el KRI decorativo: «número de capacitaciones» no mide riesgo; «eventos de fraude por cada 10.000 transacciones con umbral 1.5» sí. La validación de un KRI es empírica: en la serie histórica, ¿rompió el umbral antes de los incidentes severos? Un KRI que nunca se rompió ni se cumplió no discrimina nada.</p>
+<p>Ejemplo concreto: Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero y el riesgo tecnológico lidera el crecimiento de incidentes. El KRI «tasa de intentos de fraude por 10.000 transacciones QR» con meta ≤ 2.0 y alerta ≥ 1.4 se alimentó del registro de eventos; el pico de noviembre (1.8) activó la revisión de límites por dispositivo.</p>
+<h3>3. Diseño de KRIs para fraude externo en pagos QR</h3>
+<p>La alta dirección revisa los KRIs cada mes y la cultura de riesgo es factor crítico del sistema de gestión. Las empresas supervisadas reportan eventos con taxonomías estándar y la medición debe ser proporcional a la operación  --&gt; B[KRI prevencion]   A --&gt; C[KRI deteccion]   A --&gt; D[KRI respuesta]   B --&gt; E{&gt;= alerta?}   E --&gt;|si| F[Alerta al comite]   F --&gt; G[Plan 30 dias]   B --&gt; H[Limite apetito PEN 300k]   H --&gt; I{Breach?}   I --&gt;|si| J[Revision extraordinaria]</p>
+<pre><code>
+## Hands-on Exercise
+
+**Entregable: Diseño y calibración de una familia de KRIs.**
+
+1. Deriva los 3 KRIs del evento de fraude QR con fórmula y fuente.
+2. Calibra meta y alerta con la serie histórica del enunciado.
+3. Conecta cada KRI al límite del apetito que protege.
+4. Completa el esqueleto Python del semáforo mensual.
+</code></pre>
+<p>undefined</p>
+<pre><code>
+**Rúbrica de éxito (cada ítem es verificable):**
+
+1. Los 3 KRIs tienen fórmula, fuente de datos y responsable.
+2. Metas y alertas calibradas con serie histórica propia, citada.
+3. Cada KRI referencia el límite de apetito que protege.
+4. El semáforo Python distingue verde, ámbar y rojo con breach del límite.
+
+## Summary
+
+- El apetito son 5-8 límites numéricos con semáforo, no una declaración de intenciones.
+- Un KRI válido se alimenta de datos reales, tiene meta, alerta y responsable, y discriminó en la historia.
+- La familia de KRIs de fraude cubre prevención, detección y respuesta con dueños distintos.
+- La calibración es local (serie propia) y se recalibra semestralmente o tras incidente severo.
+
+## Key Takeaways
+
+- El apetito son 5-8 límites numéricos con semáforo, no una declaración de intenciones.
+- Un KRI válido se alimenta de datos reales, tiene meta, alerta y responsable, y discriminó en la historia.
+- La familia de KRIs de fraude cubre prevención, detección y respuesta con dueños distintos.
+- La calibración es local (serie propia) y se recalibra semestralmente o tras incidente severo.
+
+![graph TD](assets/image-concept-6.svg)
+</code></pre>
+</article>
+</main>
+</body>
+</html>

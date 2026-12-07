@@ -1,0 +1,463 @@
+{
+  "interactions": [
+    {
+      "id": "mcq-1",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l3-21",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-2",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l2-30",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-3",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l2-06",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-4",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l4-36",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-5",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l4-12",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-6",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l2-18",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-7",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l4-24",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-8",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l3-33",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-9",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l4-35",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-10",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l1-03",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-11",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l3-09",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-12",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l1-15",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-13",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l3-20",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-14",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l1-27",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-15",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l3-32",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-16",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l2-05",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-17",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l4-11",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-18",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l1-13",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-19",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l2-17",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-20",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l4-22",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-21",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l1-26",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-22",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l2-29",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-23",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l4-34",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-24",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l1-02",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-25",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l2-04",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-26",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l3-08",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-27",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l4-10",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-28",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l1-14",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-29",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l2-16",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-30",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l4-23",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-31",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l1-25",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-32",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l3-31",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-33",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l1-01",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-34",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m1l3-07",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-35",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m2l3-19",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "mcq-36",
+      "type": "mcq",
+      "modality": "MCQ",
+      "objectiveId": "obj-m3l2-28",
+      "runtime": "self-contained",
+      "runtimeNote": "Autónomo: el jugador de quiz inlinado en index.html corrige localmente en el navegador (sin servidor).",
+      "file": "assessments/quiz.json"
+    },
+    {
+      "id": "sa-obj-m1l2-05",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m1l2-05",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m1l2-06",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m1l2-06",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m1l3-09",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m1l3-09",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m1l4-12",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m1l4-12",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m2l1-13",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m2l1-13",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m2l2-18",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m2l2-18",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m2l3-21",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m2l3-21",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m2l4-24",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m2l4-24",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m3l1-27",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m3l1-27",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m3l2-29",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m3l2-29",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m3l2-30",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m3l2-30",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m3l3-33",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m3l3-33",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m3l4-34",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m3l4-34",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m3l4-35",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m3l4-35",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    },
+    {
+      "id": "sa-obj-m3l4-36",
+      "type": "short_answer",
+      "modality": "SHORT_ANSWER",
+      "objectiveId": "obj-m3l4-36",
+      "runtime": "aicf-viewer-bff",
+      "runtimeNote": "Requiere el Viewer/dashboard autenticado de AICF (ShortAnswerJudge servidor vía postMessage→BFF). En hosting estático SOLO se persiste el borrador local; el veredicto del juez NO se simula.",
+      "file": "assessments/short-answer.json"
+    }
+  ]
+}
