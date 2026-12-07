@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 8</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1a202c; background: #f7fafc; margin: 0; padding: 1.5rem; font-size: 1rem; }
+main { max-width: 48rem; margin: 0 auto; }
+h1 { font-size: 1.75rem; margin-top: 1.5rem; color: #1a202c; }
+h2 { font-size: 1.5rem; margin-top: 1.25rem; color: #1a202c; }
+h3 { font-size: 1.25rem; margin-top: 1rem; color: #1a202c; }
+p { margin: 0.75rem 0; }
+code { background: #edf2f7; padding: 0.125rem 0.25rem; border-radius: 0.25rem; font-family: ui-monospace, "SF Mono", "Courier New", monospace; }
+pre { background: #1a202c; color: #f7fafc; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; }
+pre code { background: transparent; padding: 0; color: inherit; }
+ul, ol { margin: 0.75rem 0; padding-left: 1.5rem; }
+li { margin: 0.25rem 0; }
+a { color: var(--aicf-accent); text-decoration: underline; }
+    /* F4B T3 — shared WCAG AA base (learner package + slides) */
+    :root {
+      --aicf-bg: #ffffff;
+      --aicf-bg-alt: #f7fafc;
+      --aicf-fg: #1a202c;
+      --aicf-muted: #4a5568;
+      --aicf-border: #e2e8f0;
+      --aicf-accent: #2c7a7b;
+      --aicf-accent-fg: #ffffff;
+      --aicf-code-bg: #edf2f7;
+      --aicf-pre-bg: #1a202c;
+      --aicf-pre-fg: #f7fafc;
+      --aicf-focus-ring: #2c7a7b;
+    }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible,
+    input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--aicf-focus-ring);
+      outline-offset: 2px;
+    }
+    img { max-width: 100%; height: auto; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+</style>
+</head>
+<body>
+<main role="main">
+<article aria-label="Lesson 8 content">
+<h2>Bienvenida</h2>
+<p>Bienvenido a Lección 4: Evaluación integradora del riesgo — Identificación, Medición. En esta lección, junto al docente, recorres con datos y ejemplos del sistema financiero peruano los conceptos para operar el sistema de gestión de riesgos de una fintech bajo supervisión de la SBS. Cada sección termina en algo verificable: un registro, una calificación, una decisión.</p>
+<h2>Contacto y Soporte</h2>
+<p>Canal de contacto y soporte académico: soporte@academiainnovaing.pe (respuesta en menos de 24 horas hábiles). El canal de ayuda abarca asistencia técnica de la plataforma y consultas de contenido.</p>
+<h2>Preguntas Frecuentes</h2>
+<ul>
+<li><strong>¿Esta consulta aplica a mi fintech si aún está en sandbox?</strong> Sí: el diseño es proporcional; usa el mismo esqueleto con menos eventos.</li>
+<li><strong>¿Necesito datos históricos?</strong> Para calibrar anclas y KRIs, sí; con menos de dos años usa la matriz con anclas del sector.</li>
+<li><strong>¿Qué pasa si mi duda es regulatoria y no técnica?</strong> Escálala al canal de soporte con la etiqueta normativa y llega al instructor responsable del módulo.</li>
+</ul>
+<h2>Accesibilidad</h2>
+<p>Accesibilidad de la lección: los diagramas incluyen texto alternativo descriptivo, los bloques de código llegan con fuente monoespaciada ampliable y cada ejercicio resulta compatible con lector de pantalla. Para un ajuste adicional, escríbenos por el canal de soporte.</p>
+<h2>Learning Objectives</h2>
+<ul>
+<li>Calcular la priorización de remediación de brechas usando probabilidad e impacto de la matriz de riesgos.</li>
+<li>Explicar cómo los escenarios de pérdida cuantifican exposiciones severas más allá de la matriz cualitativa.</li>
+<li>Juzgar la suficiencia de la medición de riesgos de una fintech a partir de su matriz y sus escenarios documentados.</li>
+</ul>
+<h2>Introduction</h2>
+<p>La matriz de riesgos permite priorizar la remediación usando probabilidad e impacto . La priorización efectiva usa un índice compuesto: exposición (P×I) × antigüedad de la brecha × degradación del control. Una brecha en un evento P=4×I=3 con 120 días de antigüedad y control degradado puntúa más alto que una P=2×I=5 recién detectada, porque la primera ya está materializándose. Esta lección trabaja esos conceptos a nivel evaluate: no basta reconocerlos, hay que aplicarlos sobre artefactos concretos.</p>
+<h2>Key Concepts</h2>
+<h3>1. Priorización de brechas con probabilidad e impacto</h3>
+<p>La matriz de riesgos debe documentar la probabilidad e impacto de cada evento y el apetito de riesgo debe ser aprobado por el directorio cada año. La matriz de riesgos permite priorizar la remediación usando probabilidad e impacto . La priorización efectiva usa un índice compuesto: exposición (P×I) × antigüedad de la brecha × degradación del control. Una brecha en un evento P=4×I=3 con 120 días de antigüedad y control degradado puntúa más alto que una P=2×I=5 recién detectada, porque la primera ya está materializándose. El índice no sustituye el juicio: lo ordena.</p>
+<p>El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos y la matriz de riesgos debe documentar la probabilidad e impacto de cada evento. La decisión de diseño es la regla de corte: remediar «todo lo crítico» sin presupuesto explícito genera listas eternas. La práctica regulatoria converge en: brechas con índice &gt; umbral se remedian en 30-60 días con plan documentado; el resto entra al backlog trimestral con revisión de índice. El directorio ve el índice agregado por categoría y su evolución.</p>
+<p>Ejemplo concreto: Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad y el reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. El índice de la brecha «MFA parcial en alta de dispositivos» (P4×I3, 120 días, control degradado) da 4×3×2×1.5 = 36; encabeza la cola frente a «依赖 proveedor SMS» (P2×I4, 20 días, control operativo) con índice 10.</p>
+<h3>2. Escenarios de pérdida y suficiencia de la medición</h3>
+<p>Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad y el apetito de riesgo debe ser aprobado por el directorio cada año. Los enfoques cuantitativos como escenarios de pérdida complementan la matriz . Juzgar la suficiencia de la medición exige tres pruebas: cobertura (¿cada categoría SBS tiene al menos un escenario severo documentado?), calibración (¿los supuestos difieren &gt;2x de la serie histórica?) y acción (¿algún límite del apetito se ajustó por un escenario?). Una medición que pasa las tres pruebas sostiene el apetito; si falla una, el límite es una cifra sin fundamento.</p>
+<p>Las entidades reportan eventos de pérdida operacional con taxonomías estándar, la medición admite matrices de calor y escenarios de pérdida y la alta dirección revisa los KRIs cada mes. El error de suficiencia más común es la cobertura selectiva: escenarios detallados para fraude (fácil de imaginar) y vacío para riesgo legal (incómodo de cuantificar). La prueba de cobertura se aplica por categoría SBS, no por facilidad; el riesgo legal demanda escenarios de sanción y litigio con supuestos explícitos, aunque sean incómodos.</p>
+<p>Ejemplo concreto: La alta dirección revisa los KRIs cada mes y la cultura de riesgo es factor crítico del sistema de gestión. La medición de una fintech pasa cobertura (4 categorías, 4 escenarios), falla calibración en tecnológico (supuesto 0.5/año vs historia 2/año) y el comité ajusta el supuesto y el límite.</p>
+<h3>3. Suficiencia agregada del sistema de medición</h3>
+<p>Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero y el riesgo tecnológico lidera el crecimiento de incidentes. El sistema debe ser proporcional al tamaño y complejidad . La suficiencia agregada se evalúa con la cadena completa: eventos → matriz con anclas → KRIs calibrados → escenarios recalibrados → límites del apetito. La cadena se rompe por su eslabón más débil: KRIs perfectos sobre una matriz sin anclas miden ruido con precisión.</p>
+<p>Las entidades reportan eventos de pérdida operacional con taxonomías estándar y la medición admite matrices de calor y escenarios de pérdida. La evaluación integradora usa mínimos bloqueantes como en el gobierno: si la matriz carece de anclas o los escenarios de recalibración, la medición global no puede declararse «alta» sin importar cuán sofisticado sea el tablero. La calificación honesta impulsa la inversión donde rompe la cadena, no donde brilla el dashboard.</p>
+<p>Ejemplo concreto: Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad, el reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos y la matriz de riesgos debe documentar la probabilidad e impacto de cada evento. La autoevaluación declara medición «media»: KRIs y tablero excelentes, escenarios sin recalibrar; el plan de mejora ataca la recalibración, no la compra de más herramientas.</p>
+<p><strong>Caso de estudio.</strong> Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS, el registro ante la SBS es obligatorio para operar y las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. Una fintech peruana priorizó 23 brechas con el índice compuesto: las 5 superiores (índice &gt;30) entraron a plan 30-60 días con presupuesto asignado y las 18 restantes al backlog trimestral; el índice agregado por categoría bajó de 187 a 74 en dos trimestres y la inspección SBS valoró la «gestión de brechas con criterio explícito y medible».</p>
+<h2>Practical Application</h2>
+<p>Las entidades reportan eventos de pérdida operacional con taxonomías estándar, la medición admite matrices de calor y escenarios de pérdida y la alta dirección revisa los KRIs cada mes. El procedimiento puntúa las brechas con el índice compuesto y evalúa la suficiencia de la medición.</p>
+<ol>
+<li>Calcular el índice de cada brecha: exposición × antigüedad × degradación.</li>
+<li>Ordenar la cola y definir el corte 30-60 días con presupuesto.</li>
+<li>Aplicar las tres pruebas de suficiencia (cobertura, calibración, acción) a la medición.</li>
+<li>Emitir la calificación de medición con mínimos bloqueantes y plan de mejora.</li>
+</ol>
+<pre><code data-language="undefined">undefined</code></pre>
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Remediar «todo lo crítico» sin presupuesto</strong> — ocurre en listas de brechas críticas sin recursos asignados. Detección: brechas críticas &gt;90 días sin plan; índice agregado sin evolución; directorio sin decisión de presupuesto.</li>
+<li><strong>Cobertura selectiva de escenarios</strong> — ocurre en escenarios solo para fraude, vacío en riesgo legal. Detección: categorías SBS sin escenario severo documentado; límites de apetito sin fundamento en categorías no modeladas.</li>
+<li><strong>Medición declarada alta por el dashboard</strong> — ocurre en inversión en visualización sobre calidad del dato. Detección: cadena rota: KRIs sofisticados sobre matriz sin anclas o escenarios sin recalibrar; autoevaluación no bloqueante.</li>
+</ul>
+<h2>Visual Reference</h2>
+<p>El siguiente diagrama ilustra la estructura y el flujo de la lección:</p>
+<pre><code data-language="mermaid">graph TD
+  A[Brecha] --&gt; B[Indice: P x I x antiguedad x degradacion]
+  B --&gt; C{Indice &gt; umbral?}
+  C --&gt;|si| D[Plan 30-60 dias + presupuesto]
+  C --&gt;|no| E[Backlog trimestral]
+  D --&gt; F[Evolucion del indice al directorio]
+  E --&gt; F
+  F --&gt; G{Suficiencia: cobertura + calibracion + accion}
+  G --&gt;|falla| H[Plan de mejora del eslabon]
+  G --&gt;|pasa| I[Medicion sostiene el apetito]</code></pre>
+<h2>Hands-on Exercise</h2>
+<p><strong>Entregable: Priorización de brechas con índice compuesto.</strong></p>
+<ol>
+<li>Calcula el índice de las 10 brechas del enunciado.</li>
+<li>Ordena la cola y define el corte con presupuesto explícito.</li>
+<li>Aplica las tres pruebas de suficiencia a la medición de la fintech del caso.</li>
+<li>Completa el esqueleto Python del corte presupuestario.</li>
+</ol>
+<pre><code data-language="undefined">undefined</code></pre>
+<p><strong>Rúbrica de éxito (cada ítem es verificable):</strong></p>
+<ol>
+<li>El índice compuesto se calcula con exposición, antigüedad y degradación por brecha.</li>
+<li>El corte 30-60 días tiene presupuesto explícito en horas.</li>
+<li>Las tres pruebas de suficiencia se aplican por categoría SBS.</li>
+<li>La calificación de medición usa mínimos bloqueantes honestos.</li>
+</ol>
+<h2>Summary</h2>
+<ul>
+<li>El índice compuesto (P×I × antigüedad × degradación) ordena la remediación donde ya se materializa el riesgo.</li>
+<li>La suficiencia de la medición son tres pruebas: cobertura por categoría, calibración contra historia y acción sobre el apetito.</li>
+<li>La cadena de medición se rompe por el eslabón más débil, no por el menos visible.</li>
+<li>El corte de cola es presupuestario y explícito: «todo crítico» sin recursos es una lista eterna.</li>
+</ul>
+<h2>Key Takeaways</h2>
+<ul>
+<li>El índice compuesto (P×I × antigüedad × degradación) ordena la remediación donde ya se materializa el riesgo.</li>
+<li>La suficiencia de la medición son tres pruebas: cobertura por categoría, calibración contra historia y acción sobre el apetito.</li>
+<li>La cadena de medición se rompe por el eslabón más débil, no por el menos visible.</li>
+<li>El corte de cola es presupuestario y explícito: «todo crítico» sin recursos es una lista eterna.</li>
+</ul>
+<p><img src="../assets/image-concept-8.svg" alt="graph TD" loading="lazy" /></p>
+</article>
+</main>
+</body>
+</html>

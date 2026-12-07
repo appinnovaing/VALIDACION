@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1a202c; background: #f7fafc; margin: 0; padding: 1.5rem; font-size: 1rem; }
+main { max-width: 48rem; margin: 0 auto; }
+h1 { font-size: 1.75rem; margin-top: 1.5rem; color: #1a202c; }
+h2 { font-size: 1.5rem; margin-top: 1.25rem; color: #1a202c; }
+h3 { font-size: 1.25rem; margin-top: 1rem; color: #1a202c; }
+p { margin: 0.75rem 0; }
+code { background: #edf2f7; padding: 0.125rem 0.25rem; border-radius: 0.25rem; font-family: ui-monospace, "SF Mono", "Courier New", monospace; }
+pre { background: #1a202c; color: #f7fafc; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; }
+pre code { background: transparent; padding: 0; color: inherit; }
+ul, ol { margin: 0.75rem 0; padding-left: 1.5rem; }
+li { margin: 0.25rem 0; }
+a { color: var(--aicf-accent); text-decoration: underline; }
+    /* F4B T3 — shared WCAG AA base (learner package + slides) */
+    :root {
+      --aicf-bg: #ffffff;
+      --aicf-bg-alt: #f7fafc;
+      --aicf-fg: #1a202c;
+      --aicf-muted: #4a5568;
+      --aicf-border: #e2e8f0;
+      --aicf-accent: #2c7a7b;
+      --aicf-accent-fg: #ffffff;
+      --aicf-code-bg: #edf2f7;
+      --aicf-pre-bg: #1a202c;
+      --aicf-pre-fg: #f7fafc;
+      --aicf-focus-ring: #2c7a7b;
+    }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible,
+    input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--aicf-focus-ring);
+      outline-offset: 2px;
+    }
+    img { max-width: 100%; height: auto; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+</style>
+</head>
+<body>
+<main role="main">
+<article aria-label="Lesson 3 content">
+<h2>Bienvenida</h2>
+<p>Bienvenido a Lección 3: Análisis y medición del riesgo — Marco Normativo. En esta lección, junto al docente, recorres con datos y ejemplos del sistema financiero peruano los conceptos para operar el sistema de gestión de riesgos de una fintech bajo supervisión de la SBS. Cada sección termina en algo verificable: un registro, una calificación, una decisión.</p>
+<h2>Contacto y Soporte</h2>
+<p>Canal de contacto y soporte académico: soporte@academiainnovaing.pe (respuesta en menos de 24 horas hábiles). El canal de ayuda abarca asistencia técnica de la plataforma y consultas de contenido.</p>
+<h2>Preguntas Frecuentes</h2>
+<ul>
+<li><strong>¿Esta consulta aplica a mi fintech si aún está en sandbox?</strong> Sí: el diseño es proporcional; usa el mismo esqueleto con menos eventos.</li>
+<li><strong>¿Necesito datos históricos?</strong> Para calibrar anclas y KRIs, sí; con menos de dos años usa la matriz con anclas del sector.</li>
+<li><strong>¿Qué pasa si mi duda es regulatoria y no técnica?</strong> Escálala al canal de soporte con la etiqueta normativa y llega al instructor responsable del módulo.</li>
+</ul>
+<h2>Accesibilidad</h2>
+<p>Accesibilidad de la lección: los diagramas incluyen texto alternativo descriptivo, los bloques de código llegan con fuente monoespaciada ampliable y cada ejercicio resulta compatible con lector de pantalla. Para un ajuste adicional, escríbenos por el canal de soporte.</p>
+<h2>Learning Objectives</h2>
+<ul>
+<li>Reconocer las categorías de riesgo operacional de la taxonomía SBS: fraude interno, fraude externo, riesgo legal y riesgo tecnológico.</li>
+<li>Interpretar el alcance del sandbox regulatorio y su relación con la innovación financiera promovida por la Ley N° 31143.</li>
+<li>Comparar los enfoques cualitativos (matrices de calor) y cuantitativos (escenarios de pérdida) para medir el riesgo operacional.</li>
+</ul>
+<h2>Introduction</h2>
+<p>La medición del riesgo operacional puede realizarse con enfoques cualitativos como matrices de calor . La matriz de calor califica cada evento en dos dimensiones —probabilidad (1-5) e impacto (1-5)— y colorea la celda resultante: verde (1-6), ámbar (8-12), rojo (15-25). Su fortaleza es la comunicabilidad directiva: un directorio lee una matriz 5×5 en segundos. Esta lección trabaja esos conceptos a nivel analyze: no basta reconocerlos, hay que aplicarlos sobre artefactos concretos.</p>
+<h2>Key Concepts</h2>
+<h3>1. Matrices de calor: fortalezas y límites del enfoque cualitativo</h3>
+<p>La matriz de riesgos debe documentar la probabilidad e impacto de cada evento y el apetito de riesgo debe ser aprobado por el directorio cada año. La medición del riesgo operacional puede realizarse con enfoques cualitativos como matrices de calor . La matriz de calor califica cada evento en dos dimensiones —probabilidad (1-5) e impacto (1-5)— y colorea la celda resultante: verde (1-6), ámbar (8-12), rojo (15-25). Su fortaleza es la comunicabilidad directiva: un directorio lee una matriz 5×5 en segundos. Su límite es la equivalencia falsa: un evento P=5×I=3 (crónico y moderado) puntúa 15, igual que un evento P=3×I=5 (raro y severo), pero la remediación y el apetito de cada uno son opuestos.</p>
+<p>Las entidades reportan eventos de pérdida operacional con taxonomías estándar y la medición admite matrices de calor y escenarios de pérdida. La mitigación práctica es calificar con escalas anclas: la probabilidad 3 se define como «1-3 eventos por trimestre» y el impacto 3 como «pérdida PEN 37.000-185.000», eliminando la subjetividad del evaluador. El análisis de la matriz debe distinguir la diagonal alta-baja (eventos crónicos) de la baja-alta (eventos severos), porque el apetito del directorio suele ser asimétrico.</p>
+<p>Ejemplo concreto: Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad y el reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. Una billetera digital marca «fraude externo crónico» en P=5×I=2 (ámbar, 10) y «compromiso de credenciales masivo» en P=2×I=5 (rojo, 10): mismo puntaje, presupuestos de remediación radicalmente distintos.</p>
+<h3>2. Escenarios de pérdida: el enfoque cuantitativo</h3>
+<p>La alta dirección revisa los KRIs cada mes y la cultura de riesgo es factor crítico del sistema de gestión. Los enfoques cuantitativos como escenarios de pérdida trascienden la matriz cualitativa . Un escenario de pérdida severa documenta: evento desencadenante, supuesto de severidad (pérdida estimada en percentil 95), frecuencia anual estimada y exposición agregada. Frente a la matriz, el escenario fuerza a explicitar los supuestos numéricos y permite comparar la exposición contra el capital y el apetito aprobado.</p>
+<p>La alta dirección revisa los KRIs cada mes y la cultura de riesgo es factor crítico del sistema de gestión. La decisión de diseño es la profundidad del análisis: un tablero con 15-20 escenarios calibrados por año es sostenible para un equipo de 3-5 personas; una biblioteca de 100+ escenarios sin recalibración anual se convierte en ficción documental. La recalibración usa la serie histórica de eventos registrados: si el escenario «phishing masivo» estimaba 50 eventos/año y ocurrieron 210, el supuesto de frecuencia quedó desactualizado.</p>
+<p>Ejemplo concreto: Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero, el riesgo tecnológico lidera el crecimiento de incidentes y las entidades reportan eventos de pérdida operacional con taxonomías estándar. El escenario «indisponibilidad del switch de pagos 4 horas» documenta severidad P95 de PEN 220.000 por compensaciones y frecuencia 0.25/año; la exposición anual esperada es PEN 55.000, que el comité compara contra el deducible del seguro cibernético.</p>
+<h3>3. Selección del enfoque según madurez y obligación regulatoria</h3>
+<p>Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad, el reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos y la matriz de riesgos debe documentar la probabilidad e impacto de cada evento. El reglamento exige identificar, medir, monitorear, controlar y reportar los riesgos, sin imponer un método único . La selección depende de la madurez de los datos: con menos de 2 años de serie histórica de eventos, la matriz ancla es honesta y el escenario cuantitativo es especulación; con 3+ años y 200+ eventos registrados, la matriz sin escenarios subestima la severa cola.</p>
+<p>Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS, el registro ante la SBS es obligatorio para operar y las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. La integración regulatoria exige que ambos enfoques alimenten el MISMO inventario: cada evento de la matriz puede tener escenarios asociados, y cada escenario calibrado referencia los eventos históricos que lo sustentan. Mantener «la matriz del cumplimiento» y «los escenarios de riesgo» en documentos separados garantiza contradicciones ante la inspección.</p>
+<p>Ejemplo concreto: El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos, la matriz de riesgos debe documentar la probabilidad e impacto de cada evento y el apetito de riesgo debe ser aprobado por el directorio cada año. Una fintech con 14 meses de operación presenta matriz ancla + 3 escenarios piloto; a los 3 años, la matriz se conserva para el directorio y los 18 escenarios recalibrados soportan el límite de apetito cuantitativo.</p>
+<p><strong>Caso de estudio.</strong> Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero y el riesgo tecnológico lidera el crecimiento de incidentes. Una fintech peruana de créditos digitales descubrió en una inspección que su matriz calificaba «fraude en originación» en ámbar mientras su escenario cuantitativo estimaba una exposición anual de PEN 340.000, superior al apetito aprobado; la SBS requirió unificar ambos artefactos en un solo inventario con trazabilidad bidireccional y recalibración semestral.</p>
+<h2>Practical Application</h2>
+<p>Las entidades reportan eventos de pérdida operacional con taxonomías estándar, la medición admite matrices de calor y escenarios de pérdida y la alta dirección revisa los KRIs cada mes. El siguiente análisis compara ambos enfoques sobre el mismo inventario y produce la recomendación de uso combinado.</p>
+<ol>
+<li>Construir la matriz de calor con escalas anclas para los 12 eventos principales del inventario.</li>
+<li>Documentar 3 escenarios de pérdida severa con supuestos de frecuencia y severidad P95.</li>
+<li>Cruzar la exposición cuantitativa contra el apetito de riesgo aprobado.</li>
+<li>Redactar la recomendación de enfoque por segmento de riesgo (crónico vs severo).</li>
+</ol>
+<pre><code data-language="undefined">undefined</code></pre>
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Equivalentismo del producto P×I</strong> — ocurre en comités que priorizan solo por el puntaje 1-25. Detección: eventos crónicos y severos con igual puntaje y presupuestos idénticos; apetito simétrico documentado para riesgos asimétricos.</li>
+<li><strong>Escenarios sin recalibración anual</strong> — ocurre en bibliotecas de escenarios construidas una vez y nunca actualizadas. Detección: supuestos de frecuencia que difieren &gt;2x de la serie histórica registrada; escenarios sin fuente de datos citada.</li>
+<li><strong>Matriz y escenarios en documentos separados</strong> — ocurre en áreas de cumplimiento y riesgo que mantienen artefactos paralelos. Detección: inventario de eventos sin enlace a escenarios; contradicciones de calificación entre matriz y escenario para el mismo evento.</li>
+</ul>
+<h2>Visual Reference</h2>
+<p>El siguiente diagrama ilustra la estructura y el flujo de la lección:</p>
+<pre><code data-language="mermaid">graph TB
+  A[Inventario de eventos] --&gt; B{Serie histórica?}
+  B --&gt;|&lt; 2 años| C[Matriz de calor con anclas]
+  B --&gt;|&gt;= 3 años| D[Escenarios de pérdida P95]
+  C --&gt; E[Reporte directivo]
+  D --&gt; F[Límite de apetito cuantitativo]
+  E --&gt; G[Revisión anual conjunta]
+  F --&gt; G</code></pre>
+<h2>Hands-on Exercise</h2>
+<p><strong>Entregable: Comparación matriz vs escenarios sobre el mismo inventario.</strong></p>
+<ol>
+<li>Califica los 12 eventos con escalas anclas en la matriz.</li>
+<li>Documenta 3 escenarios de pérdida severa con supuestos explícitos.</li>
+<li>Calcula la exposición esperada y compárala contra el apetito.</li>
+<li>Completa el esqueleto Python que decide el enfoque por segmento.</li>
+</ol>
+<pre><code data-language="undefined">undefined</code></pre>
+<p><strong>Rúbrica de éxito (cada ítem es verificable):</strong></p>
+<ol>
+<li>Los 12 eventos tienen calificación con anclas y no con juicio libre.</li>
+<li>Los 3 escenarios citan fuente de datos y supuesto de frecuencia verificable.</li>
+<li>El cálculo de exposición usa severidad × frecuencia y se compara contra el apetito documentado.</li>
+<li>El esqueleto Python distingue crónico, severo y combinado correctamente.</li>
+</ol>
+<h2>Summary</h2>
+<ul>
+<li>La matriz de calor comunica; el escenario de pérdida cuantifica: ninguno sustituye al otro.</li>
+<li>Las escalas anclas eliminan la subjetividad y la falsa equivalencia del producto P×I.</li>
+<li>La selección de enfoque depende de la serie histórica: &lt;2 años matriz ancla; 3+ años escenarios obligatorios para la cola severa.</li>
+<li>Matriz y escenarios deben vivir en el mismo inventario con trazabilidad bidireccional.</li>
+</ul>
+<h2>Key Takeaways</h2>
+<ul>
+<li>La matriz de calor comunica; el escenario de pérdida cuantifica: ninguno sustituye al otro.</li>
+<li>Las escalas anclas eliminan la subjetividad y la falsa equivalencia del producto P×I.</li>
+<li>La selección de enfoque depende de la serie histórica: &lt;2 años matriz ancla; 3+ años escenarios obligatorios para la cola severa.</li>
+<li>Matriz y escenarios deben vivir en el mismo inventario con trazabilidad bidireccional.</li>
+</ul>
+<p><img src="../assets/image-concept-3.svg" alt="Illustration of ¿Esta consulta aplica a mi fintech si aún está en sandbox" loading="lazy" /></p>
+</article>
+</main>
+</body>
+</html>

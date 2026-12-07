@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1a202c; background: #f7fafc; margin: 0; padding: 1.5rem; font-size: 1rem; }
+main { max-width: 48rem; margin: 0 auto; }
+h1 { font-size: 1.75rem; margin-top: 1.5rem; color: #1a202c; }
+h2 { font-size: 1.5rem; margin-top: 1.25rem; color: #1a202c; }
+h3 { font-size: 1.25rem; margin-top: 1rem; color: #1a202c; }
+p { margin: 0.75rem 0; }
+code { background: #edf2f7; padding: 0.125rem 0.25rem; border-radius: 0.25rem; font-family: ui-monospace, "SF Mono", "Courier New", monospace; }
+pre { background: #1a202c; color: #f7fafc; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; }
+pre code { background: transparent; padding: 0; color: inherit; }
+ul, ol { margin: 0.75rem 0; padding-left: 1.5rem; }
+li { margin: 0.25rem 0; }
+a { color: var(--aicf-accent); text-decoration: underline; }
+    /* F4B T3 — shared WCAG AA base (learner package + slides) */
+    :root {
+      --aicf-bg: #ffffff;
+      --aicf-bg-alt: #f7fafc;
+      --aicf-fg: #1a202c;
+      --aicf-muted: #4a5568;
+      --aicf-border: #e2e8f0;
+      --aicf-accent: #2c7a7b;
+      --aicf-accent-fg: #ffffff;
+      --aicf-code-bg: #edf2f7;
+      --aicf-pre-bg: #1a202c;
+      --aicf-pre-fg: #f7fafc;
+      --aicf-focus-ring: #2c7a7b;
+    }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible,
+    input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--aicf-focus-ring);
+      outline-offset: 2px;
+    }
+    img { max-width: 100%; height: auto; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+</style>
+</head>
+<body>
+<main role="main">
+<article aria-label="Lesson 2 content">
+<h2>Bienvenida</h2>
+<p>Bienvenido a Lección 2: Aplicación práctica del riesgo — Marco Normativo. En esta lección, junto al docente, recorres con datos y ejemplos del sistema financiero peruano los conceptos para operar el sistema de gestión de riesgos de una fintech bajo supervisión de la SBS. Cada sección termina en algo verificable: un registro, una calificación, una decisión.</p>
+<h2>Contacto y Soporte</h2>
+<p>Canal de contacto y soporte académico: soporte@academiainnovaing.pe (respuesta en menos de 24 horas hábiles). El canal de ayuda abarca asistencia técnica de la plataforma y consultas de contenido.</p>
+<h2>Preguntas Frecuentes</h2>
+<ul>
+<li><strong>¿Esta consulta aplica a mi fintech si aún está en sandbox?</strong> Sí: el diseño es proporcional; usa el mismo esqueleto con menos eventos.</li>
+<li><strong>¿Necesito datos históricos?</strong> Para calibrar anclas y KRIs, sí; con menos de dos años usa la matriz con anclas del sector.</li>
+<li><strong>¿Qué pasa si mi duda es regulatoria y no técnica?</strong> Escálala al canal de soporte con la etiqueta normativa y llega al instructor responsable del módulo.</li>
+</ul>
+<h2>Accesibilidad</h2>
+<p>Accesibilidad de la lección: los diagramas incluyen texto alternativo descriptivo, los bloques de código llegan con fuente monoespaciada ampliable y cada ejercicio resulta compatible con lector de pantalla. Para un ajuste adicional, escríbenos por el canal de soporte.</p>
+<h2>Learning Objectives</h2>
+<ul>
+<li>Describir los cinco procesos del sistema de gestión de riesgos: identificar, medir, monitorear, controlar y reportar.</li>
+<li>Aplicar la definición de riesgo operacional de la SBS a un caso de fraude externo en una billetera digital.</li>
+<li>Justificar por qué el riesgo tecnológico es la categoría con mayor crecimiento de incidentes según los reportes de supervisión de la SBS.</li>
+</ul>
+<h2>Introduction</h2>
+<p>El riesgo operacional bajo la SBS incluye el riesgo de fraude interno y externo, el riesgo legal y el riesgo tecnológico . La definición no es académica: determina qué eventos se registran, con qué categoría y qué obligación de reporte activan. Aplicarla exige un árbol de decisión que empiece por la intención del actor (fraude), pase por el origen (interno/externo) y termine en el efecto (pérdida financiera, sanción, interrupción del servicio).. Esta lección trabaja esos conceptos a nivel evaluate: no basta reconocerlos, hay que aplicarlos sobre artefactos concretos.</p>
+<h2>Key Concepts</h2>
+<h3>1. Definición normativa de riesgo operacional</h3>
+<p>El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos y la matriz de riesgos debe documentar la probabilidad e impacto de cada evento. El riesgo operacional bajo la SBS incluye el riesgo de fraude interno y externo, el riesgo legal y el riesgo tecnológico . La definición no es académica: determina qué eventos se registran, con qué categoría y qué obligación de reporte activan. Aplicarla exige un árbol de decisión que empiece por la intención del actor (fraude), pase por el origen (interno/externo) y termine en el efecto (pérdida financiera, sanción, interrupción del servicio).</p>
+<p>Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad y el reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. El error de aplicación típico es registrar el síntoma (caída del servicio) y no el evento de riesgo (riesgo tecnológico por dependencia de un proveedor crítico). Cada evento debe conservar categoría SBS, pérdida estimada y enlace a la matriz de riesgos.</p>
+<p>Ejemplo concreto: La matriz de riesgos debe documentar la probabilidad e impacto de cada evento y el apetito de riesgo debe ser aprobado por el directorio cada año. Un intento de fraude externo en pagos QR interoperables Yape-Plin se registra como «fraude externo», con pérdida evitada, monto intentado y control que lo detectó.</p>
+<h3>2. Registro de eventos con la taxonomía SBS</h3>
+<p>Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS y el registro ante la SBS es obligatorio para operar. Las entidades supervisadas reportan eventos de pérdida operacional usando taxonomías estándar de la SBS . El registro mínimo incluye: identificador del evento, fecha de ocurrencia y de detección, categoría taxonómica, cuantificación de la pérdida (real o evitada), línea de negocio y estado de remediación.</p>
+<p>Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero, el riesgo tecnológico lidera el crecimiento de incidentes y las entidades reportan eventos de pérdida operacional con taxonomías estándar. La decisión de diseño es el umbral de registro: registrar todo genera ruido (cientos de eventos sin pérdida); registrar solo pérdidas deja fuera los near-miss que anticipan incidentes severos. La práctica converge en registrar near-miss con pérdida potencial &gt; PEN 18.000 y todo evento con pérdida real &gt; PEN 3.700.</p>
+<p>Ejemplo concreto: Las entidades reportan eventos de pérdida operacional con taxonomías estándar, la medición admite matrices de calor y escenarios de pérdida y la alta dirección revisa los KRIs cada mes. Un ciberataque de phishing que no logró robar fondos se registra como near-miss con pérdida potencial estimada y control detectado: «autenticación multifactor».</p>
+<h3>3. Transferencia de la norma al canal digital</h3>
+<p>Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS, el registro ante la SBS es obligatorio para operar y las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. Las empresas autorizadas deben cumplir las disposiciones de gestión de riesgos aplicables a su categoría . La transferencia exige mapear cada obligación al canal digital: la obligación de reporte de eventos se convierte en telemetría de fraude en tiempo real; la de continuidad, en objetivos RTO/RPO de la plataforma de pagos.</p>
+<p>La ley fomenta la innovación financiera con sandbox regulatorio y las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. El desfase aparece cuando el área legal mantiene el mapa de obligaciones en un documento y operaciones implementa controles sin trazabilidad bidireccional. La trazabilidad obligación → control → evidencia debe ser navegable en ambos sentidos.</p>
+<p>Ejemplo concreto: Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS y las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. La matriz de trazabilidad de una fintech enlaza la obligación de reporte trimestral con el job de exportación de eventos y el correo enviado al regulador, con hash SHA-256 del archivo entregado.</p>
+<p><strong>Caso de estudio.</strong> Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero y el riesgo tecnológico lidera el crecimiento de incidentes. Una fintech peruana que procesa pagos QR detectó un patrón de fraude externo que intentaba vaciar billeteras vía ingeniería social; el evento se registró como fraude externo con pérdida evitada de PEN 48.000, el control «autenticación multifactor» bloqueó 132 intentos y el caso alimentó el KRI mensual de intentos de fraude por cada 10.000 transacciones.</p>
+<h2>Practical Application</h2>
+<p>Las entidades reportan eventos de pérdida operacional con taxonomías estándar y la medición admite matrices de calor y escenarios de pérdida. El procedimiento aplica la definición normativa a un evento real y produce el registro completo con la taxonomía SBS.</p>
+<ol>
+<li>Clasificar el evento con el árbol de decisión (intención → origen → efecto).</li>
+<li>Cuantificar la pérdida real o evitada con soporte contable.</li>
+<li>Completar el registro con categoría, línea de negocio y control detectado.</li>
+<li>Enviar el registro al repositorio y encolar el reporte periódico.</li>
+</ol>
+<pre><code data-language="undefined">undefined</code></pre>
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Registrar el síntoma y no el evento</strong> — ocurre en mesas de ayuda que abren ticket técnico por la caída sin clasificar el riesgo tecnológico subyacente. Detección: eventos con categoría SBS vacía o «otros» &gt; 10% del total; tickets cerrados sin registro de riesgo asociado.</li>
+<li><strong>Umbral de registro mal calibrado</strong> — ocurre en fintechs que registran solo pérdidas reales y pierden los near-miss predictivos. Detección: correlación nula entre near-miss y eventos severos en la serie histórica; incidentes severos sin antecedentes registrados.</li>
+<li><strong>Doble registro del mismo evento</strong> — ocurre en sistemas de ticketing y de riesgo que registran en paralelo sin idempotencia. Detección: eventos con misma fecha, monto y descripción con identificadores distintos; conteos inflados en el reporte SBS.</li>
+</ul>
+<h2>Visual Reference</h2>
+<p>El siguiente diagrama ilustra la estructura y el flujo de la lección:</p>
+<pre><code data-language="mermaid">graph LR
+  A[Evento crudo] --&gt; B{Intención?}
+  B --&gt;|dolosa| C{Origen?}
+  C --&gt;|externo| D[Fraude externo]
+  C --&gt;|interno| E[Fraude interno]
+  B --&gt;|falla| F[Riesgo tecnológico]
+  B --&gt;|demanda| G[Riesgo legal]
+  D --&gt; H[Registro SBS]
+  E --&gt; H
+  F --&gt; H
+  G --&gt; H</code></pre>
+<h2>Hands-on Exercise</h2>
+<p><strong>Entregable: Clasificador de eventos con la taxonomía SBS.</strong></p>
+<ol>
+<li>Lee los 6 eventos del enunciado.</li>
+<li>Clasifica cada uno con el árbol de decisión.</li>
+<li>Completa el esqueleto Python para clasificar automáticamente.</li>
+<li>Verifica con los 2 eventos de control que la clasificación es correcta.</li>
+</ol>
+<pre><code data-language="undefined">undefined</code></pre>
+<p><strong>Rúbrica de éxito (cada ítem es verificable):</strong></p>
+<ol>
+<li>Los 6 eventos quedan clasificados con categoría SBS y justificación de una línea.</li>
+<li>El árbol de decisión cubre los cuatro caminos (intención × origen × efecto) sin categorías «otras».</li>
+<li>El esqueleto Python clasifica correctamente los 2 eventos de control.</li>
+<li>El registro final incluye pérdida real, evitada y control detectado por evento.</li>
+</ol>
+<h2>Summary</h2>
+<ul>
+<li>La definición SBS de riesgo operacional es un árbol de decisión operativo: intención, origen y efecto determinan la categoría.</li>
+<li>El umbral de registro (near-miss con potencial &gt; PEN 18.000, pérdida real &gt; PEN 3.700) equilibra señal y ruido.</li>
+<li>La idempotencia del registro evita dobles conteos que contaminan el reporte al regulador.</li>
+<li>La trazabilidad obligación → control → evidencia debe navegarse en ambos sentidos para sobrevivir una inspección.</li>
+</ul>
+<h2>Key Takeaways</h2>
+<ul>
+<li>La definición SBS de riesgo operacional es un árbol de decisión operativo: intención, origen y efecto determinan la categoría.</li>
+<li>El umbral de registro (near-miss con potencial &gt; PEN 18.000, pérdida real &gt; PEN 3.700) equilibra señal y ruido.</li>
+<li>La idempotencia del registro evita dobles conteos que contaminan el reporte al regulador.</li>
+<li>La trazabilidad obligación → control → evidencia debe navegarse en ambos sentidos para sobrevivir una inspección.</li>
+</ul>
+<p><img src="../assets/image-concept-2.svg" alt="Agenda: Gestión de Riesgos y Cumplimiento Normativo para Fintechs Peruanas, 3 modules" loading="lazy" /></p>
+</article>
+</main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "country": "Peru",
+  "countryCode": "pe",
+  "locale": "es",
+  "currency": {
+    "code": "PEN",
+    "symbol": "S/",
+    "formatLocale": "es-PE"
+  }
+}
