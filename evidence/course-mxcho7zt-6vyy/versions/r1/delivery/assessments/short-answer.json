@@ -1,0 +1,163 @@
+{
+  "tasks": [
+    {
+      "assessmentId": "sa-obj-m1l2-05",
+      "objectiveId": "obj-m1l2-05",
+      "taskPrompt": "Una billetera digital peruana recibe un reporte de intento de fraude externo: un atacante fingió ser soporte y pidió el código MFA a un cliente de pagos QR. Aplica la definición de riesgo operacional de la SBS al caso e indica cómo debe registrarse el evento.",
+      "criteria": [
+        "Clasifica el evento como fraude externo citando la intención dolosa del atacante externo",
+        "Indica la pérdida evitada y el monto intentado como campos del registro",
+        "Identifica el control que detectó el evento (autenticación multifactor)",
+        "Menciona la ausencia de pérdida real por el bloqueo del control"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m1l2-06",
+      "objectiveId": "obj-m1l2-06",
+      "taskPrompt": "Dado el siguiente escenario: una fintech pregunta por qué la matriz de riesgos debe documentar probabilidad e impacto de cada evento y no solo uno. Con los criterios reglamentarios de la Resolución SBS N° 383-2015, compara ambas alternativas (una dimensión versus dos dimensiones) y justifica por qué la exigencia completa es la correcta.",
+      "criteria": [
+        "Cita la exigencia reglamentaria de documentar probabilidad e impacto",
+        "Explica que ambas dimensiones sustentan la priorización y el apetito",
+        "Ilustra con el contraste entre evento crónico y evento severo"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m1l3-09",
+      "objectiveId": "obj-m1l3-09",
+      "taskPrompt": "Una fintech presenta matriz con anclas actualizada, KRIs calibrados y escenarios sin recalibrar desde hace dos años. Juzga la suficiencia de esa medición con las tres pruebas (cobertura, calibración, acción).",
+      "criteria": [
+        "Declara la medición insuficiente por fallo de calibración",
+        "Aplica las tres pruebas: cobertura, calibración y acción",
+        "Vincula la recalibración con el fundamento del límite del apetito"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m1l4-12",
+      "objectiveId": "obj-m1l4-12",
+      "taskPrompt": "Dado el siguiente escenario: dos equipos con encuestas idénticas, donde el equipo A reporta 8.4 near-miss por colaborador con escalado en 47 minutos y el equipo B reporta 0.3 con escalado semanal. Con los criterios de conductas observables, compara el desempeño de ambos equipos sopesando el trade-off entre reporte activo frente al silencio, y justifica por qué la cultura de riesgo no se mide por percepción.",
+      "criteria": [
+        "Concluye que el equipo A tiene mejor cultura de riesgo",
+        "Justifica con la tasa de near-miss por colaborador",
+        "Justifica con el tiempo medio de escalado",
+        "Descarta las encuestas de percepción como métrica de cultura"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m2l1-13",
+      "objectiveId": "obj-m2l1-13",
+      "taskPrompt": "La gerencia de una billetera con 47 eventos atómicos identificados debe montar su matriz. Describe la estructura de matriz que implementarías y la versión que presentarías al directorio.",
+      "criteria": [
+        "Propone filas por evento atómico agrupadas por categoría SBS",
+        "Incluye calificación con anclas de probabilidad e impacto",
+        "Asigna dueño de primera línea y controles con estado",
+        "Define la versión de directorio top 15 por exposición"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m2l2-18",
+      "objectiveId": "obj-m2l2-18",
+      "taskPrompt": "Dado el siguiente escenario: una fintech propone 6 límites de apetito, pero 2 carecen de fuente de datos vigente (telemetría prometida a futuro). Con los criterios de coherencia con la operación real, compara las alternativas (aprobar los 6 tal cual versus aprobar 4 y condicionar 2) y justifica por qué opción es la gobernable.",
+      "criteria": [
+        "Rechaza aprobar los 6 límites tal cual",
+        "Argumenta que un límite sin datos no es medible ni exigible",
+        "Propone aprobar 4 y condicionar 2 a la telemetría"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m2l3-21",
+      "objectiveId": "obj-m2l3-21",
+      "taskPrompt": "Dado el siguiente escenario: la alta dirección de una fintech peruana necesita el tablero mensual de KRIs y el equipo debate entre 60 métricas sin jerarquía, 10 KRIs con semáforo y tendencia, o solo semáforos sin decisiones. Con los criterios de decisión en sesión y anticipación del deterioro, compara cada opción sopesando el trade-off entre completitud de datos y capacidad de decisión, y justifica por qué diseño elegirías.",
+      "criteria": [
+        "Define entre 8 y 12 KRIs con semáforo por capas del riesgo",
+        "Especifica metas y umbrales numéricos de los indicadores",
+        "Incluye la tendencia de tres meses por KRI",
+        "Añade el bloque de decisiones requeridas"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m2l4-24",
+      "objectiveId": "obj-m2l4-24",
+      "taskPrompt": "Dado el siguiente escenario: una fintech tiene KRIs calibrados y escenarios recalibrados, pero la matriz de riesgos aún se califica con juicio libre, sin anclas documentadas. Con los criterios de la cadena de medición y su eslabón más débil, compara las dos alternativas de matriz (anclada y libre), sopesa el trade-off entre precisión de los KRIs y reproducibilidad de la base, valora la suficiencia del sistema y justifica por qué no puede declararse alta.",
+      "criteria": [
+        "Declara que la medición no puede calificarse alta",
+        "Aplica el criterio de eslabón más débil a la matriz sin anclas",
+        "Dirige el plan de mejora al anclaje y no a más visualización"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m3l1-27",
+      "objectiveId": "obj-m3l1-27",
+      "taskPrompt": "Tras un fraude interno, el análisis muestra: control de acceso degradado 45 días sin alerta, detección del SOC en minutos y reporte inmediato. Atribuye responsabilidades por líneas de defensa y recomienda la remediación.",
+      "criteria": [
+        "Identifica el eslabón fallido: alerta de degradación del control",
+        "Atribuye a primera y segunda línea sin buscar culpable individual",
+        "Recomienda automatizar la alerta y no sancionar el reporte"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m3l2-29",
+      "objectiveId": "obj-m3l2-29",
+      "taskPrompt": "El ejercicio anual de simulación midió: failover manual al proveedor secundario de SMS OTP en 11 minutos totales, de los cuales 6 fueron la aprobación manual, con RPO cero. Documenta el resultado y el plan de mejora del PCN.",
+      "criteria": [
+        "Documenta RTO efectivo 11 minutos y RPO cero",
+        "Identifica la lección: la aprobación manual consume 6 minutos",
+        "Propone failover automático con salvaguardas e hito"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m3l2-30",
+      "objectiveId": "obj-m3l2-30",
+      "taskPrompt": "Dado el siguiente escenario: el servicio de transferencias de una fintech, cuya indisponibilidad de 4 horas cuesta PEN 220.000, evalúa tres estrategias de recuperación: activo-activo por PEN 380.000 al año, réplica caliente por PEN 95.000 con RTO de hasta 60 minutos, y frío por PEN 12.000 con RTO de 24 a 72 horas. Con los criterios de costo anual contra exposición y proporcionalidad al servicio crítico, compara las tres alternativas, reconoce el trade-off y justifica tu recomendación.",
+      "criteria": [
+        "Recomienda la réplica caliente",
+        "Compara costo anual contra exposición con cifras",
+        "Aplica la proporcionalidad del RTO al servicio crítico",
+        "Admite el trade-off frente al activo-activo"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m3l3-33",
+      "objectiveId": "obj-m3l3-33",
+      "taskPrompt": "Dado el siguiente escenario: la fintech A organiza su expediente por año y tarda 9 días por solicitud documental; la fintech B lo organiza por obligación con norma, artefacto, evidencia y dueño, y tarda 36 horas. Con los criterios de expediente navegable y meta de 48 horas, compara la preparación de ambas entidades sopesando el trade-off entre volumen de archivos y navegabilidad, y justifica tu valoración.",
+      "criteria": [
+        "Concluye que B está mejor preparada",
+        "Justifica con la lógica del expediente por obligación",
+        "Contrasta los tiempos 36 horas vs 9 días contra la meta de 48",
+        "Establece el tiempo de respuesta como métrica de preparación"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m3l4-34",
+      "objectiveId": "obj-m3l4-34",
+      "taskPrompt": "Debes compilar el expediente de cumplimiento de una fintech. Explica qué enfoque elegirías (vivo por obligación vs proyecto pre-inspección) y qué verificación automatizada implementarías para mantenerlo auditable.",
+      "criteria": [
+        "Elige el expediente vivo por obligación",
+        "Describe el contenido: norma, artefacto, evidencia y dueño",
+        "Implementa revisión trimestral automatizada de completitud",
+        "Justifica con completo, trazable y versionado"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m3l4-35",
+      "objectiveId": "obj-m3l4-35",
+      "taskPrompt": "Dado el siguiente escenario: una fintech presenta expediente 36 de 38 obligaciones completas (2 con plan), gobierno alto, medición media con escenarios en recalibración, PCN probado con RTO de 11 minutos y respuesta documental en 36 horas. Con los criterios de las cinco dimensiones y las puertas bloqueantes, compara lo logrado frente a lo pendiente, valora la preparación global sopesando el trade-off entre imagen y honestidad, y justifica tu calificación.",
+      "criteria": [
+        "Califica la preparación como alta con reservas explícitas",
+        "Verifica las puertas: expediente y gobierno",
+        "Declara las reservas: 2 obligaciones y recalibración",
+        "Argumenta la honestidad de la autoevaluación"
+      ]
+    },
+    {
+      "assessmentId": "sa-obj-m3l4-36",
+      "objectiveId": "obj-m3l4-36",
+      "taskPrompt": "Dado el siguiente escenario: el directorio de una fintech espera el informe ejecutivo de cierre anual y el equipo debate entre un informe de 20 páginas con todo el tablero, una página con semáforo y tendencias, o solo semáforos sin decisiones. Con los criterios de decisión en sesión y la función de interpretar y pedir, compara las tres alternativas sopesando el trade-off entre exhaustividad documental y eficacia decisoria, y justifica qué esquema presentarías y por qué.",
+      "criteria": [
+        "Estructura una página: semáforo, riesgos, PCN y decisiones",
+        "Incluye la tendencia de los límites del apetito",
+        "Cierra con 2-3 decisiones con plazo y responsable",
+        "Distingue interpretar y pedir de repetir el tablero"
+      ]
+    }
+  ]
+}
