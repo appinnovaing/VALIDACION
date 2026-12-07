@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="100%" height="auto" role="img" aria-label="Hero illustration for Cover slide for Gestión de Riesgos y Cumplimiento Normativo para Fintechs Peruanas. Audience: Perú.">
+  <defs>
+    <linearGradient id="hero-grad-1476721205" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="50%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <pattern id="hero-dots-1476721205" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.5" fill="#ffffff" opacity="0.15"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="400" fill="url(#hero-grad-1476721205)" rx="8"/>
+  <rect width="800" height="400" fill="url(#hero-dots-1476721205)" rx="8"/>
+  
+  <rect x="600" y="80" width="100" height="100" fill="#ffffff" opacity="0.12" rx="12" transform="rotate(15 650 130)"/>
+  <circle cx="720" cy="280" r="40" fill="#ffffff" opacity="0.1"/>
+  <rect x="60" y="280" width="500" height="6" fill="#ffffff" opacity="0.7" rx="3"/>
+  <text x="60" y="200" fill="#ffffff" font-family="'Inter', sans-serif" font-size="38" font-weight="bold">Cover slide for Gestión de Riesgos y C</text>
+  <text x="60" y="240" fill="#ffffff" opacity="0.8" font-family="'Inter', sans-serif" font-size="16">AICF V3 Premium Course</text>
+</svg>
