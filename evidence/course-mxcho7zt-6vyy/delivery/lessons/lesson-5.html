@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1a202c; background: #f7fafc; margin: 0; padding: 1.5rem; font-size: 1rem; }
+main { max-width: 48rem; margin: 0 auto; }
+h1 { font-size: 1.75rem; margin-top: 1.5rem; color: #1a202c; }
+h2 { font-size: 1.5rem; margin-top: 1.25rem; color: #1a202c; }
+h3 { font-size: 1.25rem; margin-top: 1rem; color: #1a202c; }
+p { margin: 0.75rem 0; }
+code { background: #edf2f7; padding: 0.125rem 0.25rem; border-radius: 0.25rem; font-family: ui-monospace, "SF Mono", "Courier New", monospace; }
+pre { background: #1a202c; color: #f7fafc; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; }
+pre code { background: transparent; padding: 0; color: inherit; }
+ul, ol { margin: 0.75rem 0; padding-left: 1.5rem; }
+li { margin: 0.25rem 0; }
+a { color: var(--aicf-accent); text-decoration: underline; }
+    /* F4B T3 — shared WCAG AA base (learner package + slides) */
+    :root {
+      --aicf-bg: #ffffff;
+      --aicf-bg-alt: #f7fafc;
+      --aicf-fg: #1a202c;
+      --aicf-muted: #4a5568;
+      --aicf-border: #e2e8f0;
+      --aicf-accent: #2c7a7b;
+      --aicf-accent-fg: #ffffff;
+      --aicf-code-bg: #edf2f7;
+      --aicf-pre-bg: #1a202c;
+      --aicf-pre-fg: #f7fafc;
+      --aicf-focus-ring: #2c7a7b;
+    }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible,
+    input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--aicf-focus-ring);
+      outline-offset: 2px;
+    }
+    img { max-width: 100%; height: auto; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+</style>
+</head>
+<body>
+<main role="main">
+<article aria-label="Lesson 5 content">
+<h2>Bienvenida</h2>
+<p>Bienvenido a Lección 1: Fundamentos del riesgo — Identificación, Medición. En esta lección, junto al docente, recorres con datos y ejemplos del sistema financiero peruano los conceptos para operar el sistema de gestión de riesgos de una fintech bajo supervisión de la SBS. Cada sección termina en algo verificable: un registro, una calificación, una decisión.</p>
+<h2>Contacto y Soporte</h2>
+<p>Canal de contacto y soporte académico: soporte@academiainnovaing.pe (respuesta en menos de 24 horas hábiles). El canal de ayuda abarca asistencia técnica de la plataforma y consultas de contenido.</p>
+<h2>Preguntas Frecuentes</h2>
+<ul>
+<li><strong>¿Esta consulta aplica a mi fintech si aún está en sandbox?</strong> Sí: el diseño es proporcional; usa el mismo esqueleto con menos eventos.</li>
+<li><strong>¿Necesito datos históricos?</strong> Para calibrar anclas y KRIs, sí; con menos de dos años usa la matriz con anclas del sector.</li>
+<li><strong>¿Qué pasa si mi duda es regulatoria y no técnica?</strong> Escálala al canal de soporte con la etiqueta normativa y llega al instructor responsable del módulo.</li>
+</ul>
+<h2>Accesibilidad</h2>
+<p>Accesibilidad de la lección: los diagramas incluyen texto alternativo descriptivo, los bloques de código llegan con fuente monoespaciada ampliable y cada ejercicio resulta compatible con lector de pantalla. Para un ajuste adicional, escríbenos por el canal de soporte.</p>
+<h2>Learning Objectives</h2>
+<ul>
+<li>Construir una matriz de riesgos documentando probabilidad e impacto para los eventos de una fintech de pagos.</li>
+<li>Explicar por qué la matriz de riesgos debe documentar la probabilidad e impacto de cada evento según la SBS.</li>
+<li>Analizar los KRIs de riesgo operacional y su frecuencia de revisión mensual por la alta dirección.</li>
+</ul>
+<h2>Introduction</h2>
+<p>La matriz de riesgos debe documentar la probabilidad e impacto de cada evento . La matriz operativa tiene siete columnas: identificador del evento, descripción, categoría SBS, probabilidad (1-5 con anclas), impacto (1-5 con anclas), dueño del riesgo y controles asociados con estado. La matriz no es una lámina de presentación: es el registro vivo que alimenta KRIs, escenarios y reportes.. Esta lección trabaja esos conceptos a nivel analyze: no basta reconocerlos, hay que aplicarlos sobre artefactos concretos.</p>
+<h2>Key Concepts</h2>
+<h3>1. Anatomía de la matriz de riesgos SBS</h3>
+<p>El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos y la matriz de riesgos debe documentar la probabilidad e impacto de cada evento. La matriz de riesgos debe documentar la probabilidad e impacto de cada evento . La matriz operativa tiene siete columnas: identificador del evento, descripción, categoría SBS, probabilidad (1-5 con anclas), impacto (1-5 con anclas), dueño del riesgo y controles asociados con estado. La matriz no es una lámina de presentación: es el registro vivo que alimenta KRIs, escenarios y reportes.</p>
+<p>La matriz de riesgos debe documentar la probabilidad e impacto de cada evento y el apetito de riesgo debe ser aprobado por el directorio cada año. La decisión de diseño es la unidad de análisis: filas por categoría (4 filas) no permiten remediación; filas por evento atómico (40-80) la permiten. La práctica peruana converge en eventos atómicos agrupados por categoría, con un máximo de 15-20 filas visibles para el directorio y el detalle completo para la segunda línea.</p>
+<p>Ejemplo concreto: Cada proceso exige artefactos auditables: inventario, matriz, KRIs, planes y reportes y la granularidad recomendada son 30 a 60 eventos por categoría SBS. La fila «fraude externo en transferencias» de una billetera digital lleva P=4, I=3, dueño «gerencia de operaciones», control «MFA + límites por dispositivo» con estado «operativo».</p>
+<h3>2. Escalas ancla para probabilidad e impacto</h3>
+<p>Las entidades reportan eventos de pérdida operacional con taxonomías estándar y la medición admite matrices de calor y escenarios de pérdida. El reglamento exige un sistema acorde con el tamaño, la naturaleza de las operaciones y la complejidad . Las anclas traducen esa proporcionalidad en números verificables: probabilidad 1 = «sin eventos en 24 meses», 3 = «1-3 eventos por trimestre», 5 = «semanal o más»; impacto 1 = «&lt; PEN 3.700», 3 = «PEN 37.000-185.000», 5 = «&gt; PEN 925.000 o afectación regulatoria». Las anclas convierten el debate de comité en una verificación contra datos.</p>
+<p>La guía de la SBS detalla las tres líneas de defensa: la primera controla el riesgo operativo, la segunda diseña la política y mide, la tercera asegura independientemente y cada proceso exige artefactos auditables: inventario, matriz, KRIs, planes y reportes. El anti-patrón es la escala sin anclas («bajo/medio/alto» subjetivo): dos evaluadores califican el mismo evento distinto y la matriz pierde trazabilidad. Con anclas, la discusión se traslada al dato («¿cuántos eventos registramos el último trimestre?») y la calificación se vuelve reproducible.</p>
+<p>Ejemplo concreto: Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad y el reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. El comité verifica el evento «phishing» contra el registro: 14 eventos el último trimestre → ancla P=3 (1-3/mes); pérdida mayor PEN 41.000 → ancla I=3.</p>
+<h3>3. Del evento al dueño: la columna que sostiene la matriz</h3>
+<p>El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos, la matriz de riesgos debe documentar la probabilidad e impacto de cada evento y el apetito de riesgo debe ser aprobado por el directorio cada año. El sistema exige identificar, medir, monitorear, controlar y reportar . La columna «dueño» es la que sostiene el ciclo: sin dueño de primera línea, el control envejece sin mantenimiento y el KRI no tiene quien responda por su meta. Cada dueño responde por la vigencia del control, la evidencia de operación y el plan de mejora.</p>
+<p>Las entidades reportan eventos de pérdida operacional con taxonomías estándar, la medición admite matrices de calor y escenarios de pérdida y la alta dirección revisa los KRIs cada mes. El error estructural es asignar la propiedad a la segunda línea (el área de riesgo es dueña de TODAS las filas): la segunda línea mide y desafía; si también es dueña, el desafío desaparece. La regla operativa: dueño siempre en primera línea; segunda línea valida; auditoría verifica.</p>
+<p>Ejemplo concreto: Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero y el riesgo tecnológico lidera el crecimiento de incidentes. La fila «disponibilidad del switch de pagos» tiene dueño al líder de plataforma; el área de riesgo objeta la calificación P=3 con datos de incidentes y el comité ajusta a P=4 con acta.</p>
+<p><strong>Caso de estudio.</strong> Cada proceso exige artefactos auditables: inventario, matriz, KRIs, planes y reportes y la granularidad recomendada son 30 a 60 eventos por categoría SBS. Una fintech peruana reconstruyó su matriz en 6 semanas: 47 eventos atómicos con anclas, dueños de primera línea y dato fuente en cada celda; la sesión de directorio aprobó el top 15 por exposición y la inspección SBS citó la matriz como evidencia de un sistema «proporcional y operativo», no documental.</p>
+<h2>Practical Application</h2>
+<p>La matriz de riesgos debe documentar la probabilidad e impacto de cada evento y el apetito de riesgo debe ser aprobado por el directorio cada año. El procedimiento construye la matriz completa desde el inventario de eventos, con anclas y dueños.</p>
+<ol>
+<li>Volcar el inventario de eventos atómicos y agrupar por categoría SBS.</li>
+<li>Calificar probabilidad e impacto contra las escalas ancla, citando el dato fuente.</li>
+<li>Asignar dueño de primera línea y controles con estado por evento.</li>
+<li>Publicar la versión de directorio (top 15 por exposición) y archivar el detalle completo.</li>
+</ol>
+<pre><code data-language="undefined">undefined</code></pre>
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Filas por categoría en lugar de evento</strong> — ocurre en matrices de 4 filas que no permiten remediación ni dueño por evento. Detección: controles compartidos por eventos heterogéneos; KRIs sin responsable; remediación imposible de rastrear.</li>
+<li><strong>Escala sin anclas</strong> — ocurre en comités que califican «bajo/medio/alto» de memoria. Detección: misma fila calificada distinto en dos sesiones; sin dato fuente citado en la celda.</li>
+<li><strong>Dueño asignado a la segunda línea</strong> — ocurre en áreas de riesgo que asumen la propiedad de todas las filas. Detección: RACI con segunda línea como responsable; controles sin mantenimiento por falta de dueño operativo; auditoría señala la pérdida de independencia.</li>
+</ul>
+<h2>Visual Reference</h2>
+<p>El siguiente diagrama ilustra la estructura y el flujo de la lección:</p>
+<pre><code data-language="mermaid">graph TD
+  A[Inventario eventos atomicos] --&gt; B[Agrupacion por categoria SBS]
+  B --&gt; C[Calificacion con anclas]
+  C --&gt; D{Dato fuente citado?}
+  D --&gt;|no| E[Recalificar con registro]
+  D --&gt;|si| F[Dueno de primera linea]
+  F --&gt; G[Controles con estado]
+  G --&gt; H[Version directorio top-15]
+  G --&gt; I[Detalle completo segunda linea]</code></pre>
+<h2>Hands-on Exercise</h2>
+<p><strong>Entregable: Construcción de la matriz con anclas.</strong></p>
+<ol>
+<li>Toma los 8 eventos del enunciado con sus datos de frecuencia y pérdida.</li>
+<li>Califica P e I con las anclas, citando el dato fuente.</li>
+<li>Asigna dueño y controles por evento.</li>
+<li>Completa el esqueleto Python que valida que toda fila tenga ancla, dato y dueño.</li>
+</ol>
+<pre><code data-language="undefined">undefined</code></pre>
+<p><strong>Rúbrica de éxito (cada ítem es verificable):</strong></p>
+<ol>
+<li>Las 8 filas tienen P e I con ancla explícita y dato fuente citado.</li>
+<li>Cada fila tiene dueño de primera línea identificado.</li>
+<li>Los controles listados tienen estado (operativo, en implementación, obsoleto).</li>
+<li>El esqueleto Python rechaza filas sin ancla, dato o con dueño de segunda línea.</li>
+</ol>
+<h2>Summary</h2>
+<ul>
+<li>La matriz SBS es un registro vivo de eventos atómicos con 7 columnas, no una lámina de comité.</li>
+<li>Las escalas ancla convierten la calificación en verificación contra datos y la hacen reproducible.</li>
+<li>El dueño es siempre de primera línea: la segunda mide y desafía, no posee.</li>
+<li>La versión de directorio muestra el top 15 por exposición; el detalle completo queda para la segunda línea.</li>
+</ul>
+<h2>Key Takeaways</h2>
+<ul>
+<li>La matriz SBS es un registro vivo de eventos atómicos con 7 columnas, no una lámina de comité.</li>
+<li>Las escalas ancla convierten la calificación en verificación contra datos y la hacen reproducible.</li>
+<li>El dueño es siempre de primera línea: la segunda mide y desafía, no posee.</li>
+<li>La versión de directorio muestra el top 15 por exposición; el detalle completo queda para la segunda línea.</li>
+</ul>
+<p><img src="../assets/image-concept-5.svg" alt="Illustration of ¿Esta consulta aplica a mi fintech si aún está en sandbox" loading="lazy" /></p>
+</article>
+</main>
+</body>
+</html>
