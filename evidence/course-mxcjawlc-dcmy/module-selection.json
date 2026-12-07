@@ -1,0 +1,10 @@
+{
+  "moduleSelectionMode": "MANUAL",
+  "recommendedModuleCount": 6,
+  "effectiveModuleCount": 3,
+  "moduleCountRationale": "MANUAL: el operador fijó 3 módulos (máximo 20). Referencia informativa AUTO: el motor recomendaba 6 (Profesionales / cohorte: 6-10 módulos × 4-6 lecciones → 6×4 (mínimo del rango)). La generación debe producir exactamente 3 módulos; ningún reintento, agente secundario o normalizador puede cambiar esta cantidad.",
+  "moduleSelectionVersion": "wp2.1-v1",
+  "approved": true,
+  "configHash": "45df9a52c3d4e9affa4e989d350a8cfa89fd4c281e8d17395f887de0c175d6c3",
+  "manualModuleCount": 3
+}
